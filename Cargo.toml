@@ -1,7 +1,10 @@
 [package]
 name = "spv-hoard"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
 description = "Content-addressed cache around glslc, so a shader build script only recompiles what changed"
-version.workspace = true
-edition.workspace = true
-license.workspace = true
-repository.workspace = true
+repository = "https://github.com/KessokuNet/spv-hoard"
+readme = "README.md"
+keywords = ["spir-v", "glsl", "shader", "build-script", "cache"]
+categories = ["build-utils", "graphics"]
